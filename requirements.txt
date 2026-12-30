@@ -1,0 +1,8 @@
+# Prompts and output parsers
+langchain-core
+# Connects LangChain to Groq
+langchain-groq
+# Reads the .env file
+python-dotenv
+# Connects Python to MongoDB
+pymongo
