@@ -1,2 +1,4 @@
 venv
 .env
+groq_app/docs/
+groq_app/chroma_db/

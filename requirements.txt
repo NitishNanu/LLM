@@ -6,3 +6,10 @@ langchain-groq
 python-dotenv
 # Connects Python to MongoDB
 pymongo
+
+langchain-chroma 
+langchain-huggingface 
+sentence-transformers 
+langchain-text-splitters 
+pypdf
+pymupdf
