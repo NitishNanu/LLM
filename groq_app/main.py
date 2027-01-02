@@ -6,6 +6,7 @@ from pymongo.errors import PyMongoError
 
 from chain import chain
 from database import save_chat, get_history, list_sessions
+from rag import retrieve, format_context, label
 
 
 def new_id():
@@ -40,8 +41,23 @@ def ask(session_id, question):
         chat_history.append(("human", record["question"]))
         chat_history.append(("ai", record["answer"]))
 
-    response = chain.invoke({"question": question, "chat_history": chat_history})
-    print(f"Answer: {response.content}")
+    docs = retrieve(question)
+    print("Answer: ", end="", flush=True)
+    response = None
+    for chunk in chain.stream({"question" : question, "chat_history": chat_history,
+                               "context": format_context(docs)}):
+        
+        print(chunk.content, end="", flush=True)
+
+        response = chunk if response is None else response + chunk
+    print()  # New line after the answer is complete
+
+    # Show the proof: the exact text the model was given
+    print("\nSources: ")
+    for i, doc in enumerate(docs, start=1):
+        preview = " ".join(doc.page_content.split())[:200]
+        print(f"[{i}] {label(doc)}: {preview}...")
+
     reasoning = response.additional_kwargs.get("reasoning_content", "")
     save_chat(session_id, question, response.content, reasoning)
 

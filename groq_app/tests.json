@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What three factors explain why deep learning has taken off now?",
+    "keyword": "Big Data",
+    "file": "6S191_MIT_DeepLearning_L1.pdf"
+  },
+  {
+    "question": "Why do neural networks need activation functions?",
+    "keyword": "non-linearities",
+    "file": "6S191_MIT_DeepLearning_L1.pdf"
+  },
+  {
+    "question": "Which technique prevents overfitting by dropping units in a neural network?",
+    "keyword": "Dropout",
+    "file": "cheatsheet-deep-learning.pdf"
+  },
+  {
+    "question": "Which metric is a hybrid measure useful for unbalanced classes?",
+    "keyword": "F1 score",
+    "file": "cheatsheet-machine-learning-tips-and-tricks.pdf"
+  },
+  {
+    "question": "Which loss function is used by support vector machines?",
+    "keyword": "Hinge",
+    "file": "cheatsheet-supervised-learning.pdf"
+  },
+  {
+    "question": "What does the k-means algorithm use to check convergence?",
+    "keyword": "distortion",
+    "file": "cheatsheet-unsupervised-learning.pdf"
+  },
+  {
+    "question": "How does the skip-gram model differ from CBOW?",
+    "keyword": "Skip-Gram",
+    "file": "cs224n-2019-notes01-wordvecs1.pdf"
+  },
+  {
+    "question": "How can analytic gradients be verified numerically?",
+    "keyword": "Gradient Check",
+    "file": "cs224n-2019-notes03-neuralnets.pdf"
+  },
+  {
+    "question": "What is a depth separation result?",
+    "keyword": "depth separation",
+    "file": "mit6_7960_f24_lec3.pdf"
+  },
+  {
+    "question": "What is deep learning as differentiable programming?",
+    "keyword": "Differentiable programming",
+    "file": "mit6_7960_f24_lec1.pdf"
+  },
+  {
+    "question": "How does backpropagation work through a chain of layers?",
+    "keyword": "Backprop",
+    "file": "mit6_7960_f24_lec2.pdf"
+  },
+  {
+    "question": "What are convolutional layers used for in grid architectures?",
+    "keyword": "Convolutional",
+    "file": "mit6_7960_f24_lec4.pdf"
+  },
+  {
+    "question": "How does message passing work in graph neural networks?",
+    "keyword": "Message passing",
+    "file": "mit6_7960_f24_lec5.pdf"
+  },
+  {
+    "question": "Why do deep networks generalize despite having many parameters?",
+    "keyword": "generalize",
+    "file": "mit6_7960_f24_lec6.pdf"
+  },
+  {
+    "question": "What is a computer network?",
+    "keyword": "autonomous computers",
+    "file": "COMPUTER_NETWORKS.pdf"
+  },
+  {
+    "question": "What are the layers of the OSI reference model?",
+    "keyword": "OSI",
+    "file": "COMPUTER_NETWORKS_NOTES.pdf"
+  },
+  {
+    "question": "What is normalization in a database?",
+    "keyword": "Normalization",
+    "file": "DBMS.pdf"
+  },
+  {
+    "question": "What are the ACID properties of a transaction?",
+    "keyword": "Atomicity",
+    "file": "DBMS_notes.pdf"
+  },
+  {
+    "question": "How does self-attention work in a transformer?",
+    "keyword": "self-attention",
+    "file": "ed3book.pdf"
+  },
+  {
+    "question": "What is population inversion in a laser?",
+    "keyword": "population inversion",
+    "file": "Engineering_Physics.pdf"
+  }
+]
